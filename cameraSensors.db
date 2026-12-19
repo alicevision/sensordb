@@ -2081,7 +2081,7 @@ Fujifilm;Fujifilm X-T1 IR;23.6;dpreview,imaging-resource
 Fujifilm;Fujifilm X-T10;23.6;digicamdb,dpreview,dxomark,imaging-resource
 Fujifilm;Fujifilm X-T100;23.5;digicamdb,dpreview,imaging-resource
 Fujifilm;Fujifilm X-T2;23.6;digicamdb,dpreview,imaging-resource
-Fujifilm;Fujifilm X-T20;23.6;digicamdb,dpreview,dxomark,imaging-resource
+Fujifilm;Fujifilm X-T20;23.5;digicamdb,dpreview,dxomark,fujifilm,imaging-resource,wikipedia
 Fujifilm;Fujifilm X-T200;23.5;digicamdb
 Fujifilm;Fujifilm X-T3;23.5;digicamdb,dpreview,imaging-resource
 Fujifilm;Fujifilm X-T30;23.5;dxomark
@@ -5035,7 +5035,7 @@ Pentax;Pentax K-1 Mark II;35.9;digicamdb,dpreview,dxomark
 Pentax;Pentax K-3;23.5;digicamdb,dpreview,dxomark,imaging-resource
 Pentax;Pentax K-3 II;23.5;digicamdb,dpreview,dxomark,imaging-resource
 Pentax;Pentax K-3 III;23.3;imaging-resource
-Pentax;Pentax K-3 Mark III;23.0;dpreview
+Pentax;Pentax K-3 Mark III;23.3;dpreview,pentax
 Pentax;Pentax K-30;23.7;digicamdb,dpreview,dxomark,imaging-resource
 Pentax;Pentax K-5;23.7;digicamdb,dpreview,imaging-resource
 Pentax;Pentax K-5 II;23.7;digicamdb,dpreview,dxomark,imaging-resource
@@ -6132,23 +6132,23 @@ Sensefly;SenseFly S.O.D.A.;12.75;usercontribution
 Sharp;Sharp Z3;5.22;devicespecifications
 Sigma;Sigma dp0 Quattro;23.5;dpreview,dxomark,imaging-resource
 Sigma;Sigma DP1;20.7;digicamdb,dpreview,imaging-resource
-Sigma;Sigma DP1 Merrill;24.0;digicamdb,dpreview
+Sigma;Sigma DP1 Merrill;23.5;digicamdb,dpreview,sigma
 Sigma;Sigma dp1 Quattro;23.5;dpreview,dxomark,imaging-resource
 Sigma;Sigma DP1s;20.7;digicamdb,dpreview,imaging-resource
 Sigma;Sigma DP1x;20.7;digicamdb,dpreview,dxomark,imaging-resource
 Sigma;Sigma DP2;20.7;digicamdb,dpreview,imaging-resource
-Sigma;Sigma DP2 Merrill;24.0;digicamdb,dpreview
+Sigma;Sigma DP2 Merrill;23.5;digicamdb,dpreview,sigma
 Sigma;Sigma dp2 Quattro;23.5;dpreview,dxomark,imaging-resource
 Sigma;Sigma DP2s;20.7;digicamdb,dpreview,dxomark,imaging-resource
 Sigma;Sigma DP2x;20.7;digicamdb,dpreview,imaging-resource
-Sigma;Sigma DP3 Merrill;24.0;digicamdb,dpreview
+Sigma;Sigma DP3 Merrill;23.5;digicamdb,dpreview,sigma
 Sigma;Sigma dp3 Quattro;23.5;dpreview,dxomark,imaging-resource
 Sigma;Sigma FP;35.9;usercontribution
 Sigma;Sigma FP L;36.0;usercontribution
-Sigma;Sigma sd Quattro;23.5;dpreview,dxomark,imaging-resource
-Sigma;Sigma sd Quattro H;26.6;dpreview,dxomark,imaging-resource
-Sigma;Sigma SD1;24.0;digicamdb,dpreview
-Sigma;Sigma SD1 Merrill;24.0;digicamdb,dpreview
+Sigma;Sigma sd Quattro;23.4;dpreview,dxomark,imaging-resource,sigma
+Sigma;Sigma sd Quattro H;26.7;dpreview,dxomark,imaging-resource,sigma
+Sigma;Sigma SD1;23.5;digicamdb,dpreview,sigma
+Sigma;Sigma SD1 Merrill;23.5;digicamdb,dpreview,sigma
 Sigma;Sigma SD10;20.7;digicamdb,dpreview
 Sigma;Sigma SD14;20.7;digicamdb,dpreview,imaging-resource
 Sigma;Sigma SD15;20.7;digicamdb,dpreview,dxomark,imaging-resource
@@ -6195,7 +6195,7 @@ Sony;DSC-RX100M5;13.2;usercontribution
 Sony;DSC-RX100M6;13.2;usercontribution
 Sony;DSC-RX100M7;13.2;usercontribution
 Sony;DSC-RX10M2;13.2;usercontribution
-Sony;DSC-RX10M3;25.4;usercontribution
+Sony;DSC-RX10M3;13.2;sony,usercontribution
 Sony;DSC-RX1RM2;35.9;usercontribution
 Sony;E6653;6.17;devicespecifications
 Sony;FDR-AX40;7.20;usercontribution
@@ -6254,7 +6254,7 @@ Sony;Sony a77 II;23.5;usercontribution
 Sony;Sony A7C;35.6;dxomark
 Sony;Sony A7IV;35.9;dxomark
 Sony;Sony a7R;35.9;dpreview
-Sony;Sony a7R II;35.8;dpreview
+Sony;Sony a7R II;35.9;dpreview,sony
 Sony;Sony a7R III;35.9;dpreview
 Sony;Sony a7R IIIA;35.9;dpreview
 Sony;Sony a7R IV;35.7;sony
@@ -6306,12 +6306,12 @@ Sony;Sony Alpha a99;35.8;dpreview
 Sony;Sony Alpha A99 II;35.9;digicamdb
 Sony;Sony Alpha DSLR-A100;23.6;digicamdb,dpreview,imaging-resource
 Sony;Sony Alpha DSLR-A200;23.6;digicamdb,dpreview,imaging-resource
-Sony;Sony Alpha DSLR-A230;23.5;digicamdb,dpreview
+Sony;Sony Alpha DSLR-A230;23.6;digicamdb,dpreview,sony
 Sony;Sony Alpha DSLR-A290;23.5;digicamdb,dpreview
 Sony;Sony Alpha DSLR-A300;23.6;digicamdb,dpreview,imaging-resource
-Sony;Sony Alpha DSLR-A330;23.5;digicamdb,dpreview
-Sony;Sony Alpha DSLR-A350;23.6;digicamdb,dpreview,imaging-resource
-Sony;Sony Alpha DSLR-A380;23.6;digicamdb,dpreview,imaging-resource
+Sony;Sony Alpha DSLR-A330;23.6;digicamdb,dpreview,sony
+Sony;Sony Alpha DSLR-A350;23.5;digicamdb,dpreview,imaging-resource,sony
+Sony;Sony Alpha DSLR-A380;23.5;digicamdb,dpreview,imaging-resource,sony
 Sony;Sony Alpha DSLR-A390;23.5;digicamdb,dpreview
 Sony;Sony Alpha DSLR-A450;23.4;digicamdb,dpreview
 Sony;Sony Alpha DSLR-A500;23.5;digicamdb,dpreview
@@ -6366,7 +6366,7 @@ Sony;Sony Alpha SLT-A33;23.5;digicamdb
 Sony;Sony Alpha SLT-A35;23.5;digicamdb
 Sony;Sony Alpha SLT-A37;23.5;digicamdb
 Sony;Sony Alpha SLT-A55;23.5;digicamdb
-Sony;Sony Alpha SLT-A55V;23.7;imaging-resource
+Sony;Sony Alpha SLT-A55V;23.5;imaging-resource,sony
 Sony;Sony Alpha SLT-A57;23.5;digicamdb
 Sony;Sony Alpha SLT-A58;23.2;digicamdb
 Sony;Sony Alpha SLT-A65;23.5;digicamdb
@@ -6872,8 +6872,8 @@ Sony;Sony DSLR-A700;23.5;usercontribution
 Sony;Sony DSLR-A900;35.9;usercontribution
 Sony;Sony FDR-X1000V;6.19;usercontribution
 Sony;Sony FDR-X3000;5.744;dpreview
-Sony;Sony FX30;23.4;dpreview
-Sony;Sony ILME-FX30;23.4;dpreview
+Sony;Sony FX30;23.3;dpreview,sony
+Sony;Sony ILME-FX30;23.3;dpreview,sony
 Sony;Sony HDR-AS300;5.744;dpreview
 Sony;Sony HDR-HC7e;4.98;usercontribution
 Sony;Sony ILCE 5000;23.2;dpreview
@@ -6916,7 +6916,7 @@ Sony;Sony Mavica FD-97;5.312;digicamdb,dpreview
 Sony;Sony NEX-3N;23.5;dxomark
 Sony;Sony NEX-5N;23.5;dxomark
 Sony;Sony NEX-5R;23.5;dxomark
-Sony;Sony NEX-5T;23.4;dxomark
+Sony;Sony NEX-5T;23.5;dxomark,sony,wikipedia
 Sony;Sony NEX-6;23.5;dxomark
 Sony;Sony NEX-7;23.5;dxomark
 Sony;Sony NEX-C3;23.5;dxomark
@@ -6938,7 +6938,7 @@ Sony;Sony SLT Alpha 77;23.5;dxomark
 Sony;Sony SLT Alpha 77 II;23.5;dxomark
 Sony;Sony SLT Alpha 99;35.8;dxomark
 Sony;Sony SLT Alpha 99 II;35.9;dxomark
-Sony;Sony SLT-A33;23.5;dpreview
+Sony;Sony SLT-A33;23.4;dpreview,sony
 Sony;Sony SLT-A35;23.5;dpreview
 Sony;Sony SLT-A37;23.5;dpreview
 Sony;Sony SLT-A55;23.5;dpreview
@@ -7000,7 +7000,7 @@ Sony;Sony Xperia ZL2 SOL25;6.17;devicespecifications
 Sony;Sony ZV-1;13.2;digicamdb
 Sony;Sony ZV-1F;13.2;imaging-resource
 Sony;Sony ZV-E10;23.5;digicamdb
-Sony;Venice;36.2;usercontribution
+Sony;Venice;36.0;sony,usercontribution
 Spice;Spice Stellar 519;3.68;devicespecifications
 Starmobile;Starmobile Up Max;4.69;devicespecifications
 Starmobile;Starmobile Up Ultra;4.69;devicespecifications
